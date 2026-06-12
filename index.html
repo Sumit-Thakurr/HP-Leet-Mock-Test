@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HP LEET Mock Test (100 Qs)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div>
+        <h1>HP LEET Mock Test</h1>
+        <div class="sub">100 Questions • Maths (25) • HP GK/GS (25) • Chemistry (25) • Physics (25)</div>
+      </div>
+      <div class="timerBox">
+        <div class="label">Time Left</div>
+        <div id="timer" class="timer">02:00:00</div>
+      </div>
+    </header>
+
+    <main>
+      <section id="screenStart" class="card">
+        <h2>Start Test</h2>
+        <ul class="rules">
+          <li>Each correct answer = <b>+4</b> marks</li>
+          <li>Each wrong answer = <b>−1</b> mark</li>
+          <li>Unanswered = <b>0</b> marks</li>
+          <li>Timer is <b>120 minutes</b></li>
+        </ul>
+        <button id="btnStart" class="primary">Start</button>
+        <p class="note">Tip: Don’t refresh during the test.</p>
+      </section>
+
+      <section id="screenTest" class="card hidden">
+        <div class="progressRow">
+          <div class="progressLeft">
+            <div id="sectionTag" class="tag">Section</div>
+            <div id="progressText" class="progressText">Question 1 of 100</div>
+          </div>
+          <div class="progressRight">
+            <span class="legend">Correct: +4 • Wrong: −1</span>
+          </div>
+        </div>
+
+        <div id="questionText" class="questionText"></div>
+
+        <form id="optionsForm" class="options"></form>
+
+        <div class="navRow">
+          <button id="btnPrev" class="ghost">Previous</button>
+          <div class="navCenter">
+            <button id="btnClear" type="button" class="ghost">Clear</button>
+          </div>
+          <button id="btnNext" class="primary">Next</button>
+        </div>
+
+        <div class="submitRow">
+          <button id="btnSubmit" class="danger">Submit Test</button>
+        </div>
+      </section>
+
+      <section id="screenResult" class="card hidden">
+        <h2>Results</h2>
+        <div class="resultGrid">
+          <div class="resultBox">
+            <div class="resultLabel">Total Score</div>
+            <div id="finalScore" class="resultValue">0</div>
+          </div>
+          <div class="resultBox">
+            <div class="resultLabel">Attempted</div>
+            <div id="attemptedCount" class="resultValue">0</div>
+          </div>
+          <div class="resultBox">
+            <div class="resultLabel">Correct</div>
+            <div id="correctCount" class="resultValue">0</div>
+          </div>
+          <div class="resultBox">
+            <div class="resultLabel">Wrong</div>
+            <div id="wrongCount" class="resultValue">0</div>
+          </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <h3>Section-wise</h3>
+        <div class="sectionScores">
+          <div class="sectionLine"><span>Maths</span><b id="scoreMath">0</b></div>
+          <div class="sectionLine"><span>HP GK & GS</span><b id="scoreGK">0</b></div>
+          <div class="sectionLine"><span>Chemistry</span><b id="scoreChem">0</b></div>
+          <div class="sectionLine"><span>Physics</span><b id="scorePhy">0</b></div>
+        </div>
+
+        <div class="divider"></div>
+
+        <button id="btnRestart" class="primary">Restart</button>
+      </section>
+    </main>
+  </div>
+
+  <!-- Question banks (your files) -->
+  <script src="questions_math.js"></script>
+  <script src="questions_hpgk.js"></script>
+  <script src="questions_chemistry.js"></script>
+  <script src="questions_physics.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
+
